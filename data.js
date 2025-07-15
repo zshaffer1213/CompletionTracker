@@ -108,7 +108,7 @@ export const storeData = [
         location: "Lansing",
         number: "23670",
         phone: "607-366-0805",
-        text: "607-644-0772",
+        text: "315-730-6808",
         isComplete: false
     },
     {
