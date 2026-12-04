@@ -10,7 +10,7 @@ export const storeData = [
         location: "Cortland",
         number: "6365",
         phone: "607-283-4770",
-        text: "315-751-4983",
+        text: "607-310-8819",
         isComplete: false
     },
     {
@@ -31,14 +31,14 @@ export const storeData = [
         location: "Waterloo",
         number: "6841",
         phone: "315-325-5719",
-        text: "315-515-9375",
+        text: "315-651-8930",
         isComplete: false
     },
     {
         location: "T-burg",
         number: "10064",
         phone: "315-679-3580",
-        text: "607-220-6428",
+        text: "607-338-2154",
         isComplete: false
     },
     {
@@ -52,14 +52,14 @@ export const storeData = [
         location: "Dryden",
         number: "14064",
         phone: "607-708-1070",
-        text: "607-345-8589",
+        text: "607-375-7523",
         isComplete: false
     },
     {
         location: "Lansing",
         number: "16838",
         phone: "607-366-0178",
-        text: "607-280-7881",
+        text: "315-430-9529",
         isComplete: false
     },
     {
@@ -73,21 +73,21 @@ export const storeData = [
         location: "Interlaken",
         number: "20950",
         phone: "607-339-2901",
-        text: "607-319-9051",
+        text: "607-342-8616",
         isComplete: false
     },
     {
         location: "Freeville",
         number: "21094",
         phone: "607-347-8974",
-        text: "607-744-9068",
+        text: "607-344-1040",
         isComplete: false
     },
     {
         location: "Union Springs",
         number: "21994",
         phone: "315-573-8947",
-        text: "607-391-5859",
+        text: "315-651-8809",
         isComplete: false
     },
     {
@@ -101,7 +101,7 @@ export const storeData = [
         location: "Locke",
         number: "22623",
         phone: "680-214-4448",
-        text: "607-310-8819",
+        text: "315-209-2826",
         isComplete: false
     },
     {
@@ -116,6 +116,13 @@ export const storeData = [
         number: "24131",
         phone: "607-238-4364",
         text: "812-552-1379",
+        isComplete: false
+    },
+    {
+        location: "Elbrige",
+        number: "old",
+        phone: "315-892-1471",
+        text: "315-224-0504",
         isComplete: false
     },
 ]
